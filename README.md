@@ -7,7 +7,7 @@ Two data packs for Minecraft Java 26.3, with no mods needed.
 - **Green Lantern: Hard-Light Powers** gives you a power ring. You can fire blasts, fly and build hard-light constructs, and you recharge the ring by reciting the oath at a Power Battery.
 - **Oa: Rise of a Lantern** is a story adventure built on top of it. You're chosen by the ring, brought to Oa and trained by the Corps chapter by chapter.
 
-Fan-made and not affiliated with DC or Mojang. Green Lantern and its characters belong to DC. This is a free, non-commercial project made for fun, with AI assistance.
+Fan-made and not affiliated with DC or Mojang. Green Lantern and its characters belong to DC. This is a free, non-commercial project made for fun.
 
 ## Downloads
 
